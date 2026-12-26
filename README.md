@@ -59,6 +59,10 @@ A high-performance professional portfolio showcasing expertise as a Systems Engi
 
 ### Version History
 
+- **v1.25 (26/12/2026)**:
+  - 📂 **CV Update**: Updated Spanish/English CV files
+  - 🚀 **Maintenance**: Global version and last updated date updated to v1.25 (December 26, 2026)
+
 - **v1.24 (08/10/2026)**:
   - 🧱 **Structural Redesign**: New layout with fixed sidebar navigation (top bar with dropdown menu on mobile), two-column hero with portrait, row-based Experience / Skills / Certifications, horizontal project cards, and a split contact section (contact list + form)
   - 🪪 **New Brand Mark**: Replaced the "MIGUEL.DEV" logo with an "MR" monogram next to the full name, in both the sidebar and the footer
@@ -183,6 +187,10 @@ Un portfolio profesional de alto rendimiento que muestra mi perfil como Ingenier
    ```
 
 ### Historial de versiones
+
+- **v1.25 (26/12/2026)**:
+  - 📂 **Actualización de CV**: Archivos de CV en español e inglés actualizados
+  - 🚀 **Mantenimiento**: Versión global y fecha de última actualización actualizadas a v1.25 (26 de diciembre de 2026)
 
 - **v1.24 (08/10/2026)**:
   - 🧱 **Rediseño estructural**: Nuevo layout con navegación lateral fija (barra superior con menú desplegable en móvil), hero en dos columnas con retrato, Experiencia / Habilidades / Certificaciones en filas, tarjetas de proyectos horizontales y sección de contacto dividida (lista de contacto + formulario)

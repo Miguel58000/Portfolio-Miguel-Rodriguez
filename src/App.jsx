@@ -180,8 +180,8 @@ function App() {
   const handleDownloadCv = (downloadLang) => {
     const targetLang = downloadLang || lang;
     const link = document.createElement('a');
-    link.href = targetLang === 'es' ? `/cv-es.pdf?v=1.24-${Date.now()}` : `/cv-en.pdf?v=1.24-${Date.now()}`;
-    link.download = `CV_Miguel_Rodriguez_${targetLang.toUpperCase()}_v1.24.pdf`;
+    link.href = targetLang === 'es' ? `/cv-es.pdf?v=1.25-${Date.now()}` : `/cv-en.pdf?v=1.25-${Date.now()}`;
+    link.download = `CV_Miguel_Rodriguez_${targetLang.toUpperCase()}_v1.25.pdf`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -333,8 +333,8 @@ function App() {
   }[c]);
 
   const footerVersion = lang === 'es'
-    ? 'v1.24 · Última actualización: 8 de octubre de 2026'
-    : 'v1.24 · Last updated: October 8, 2026';
+    ? 'v1.25 · Última actualización: 26 de diciembre de 2026'
+    : 'v1.25 · Last updated: December 26, 2026';
 
   return (
     <div className="shell">
@@ -668,8 +668,8 @@ function App() {
               <h3>{lang === 'es' ? 'Confirmar Descarga' : 'Confirm Download'}</h3>
               <p className="muted">
                 {lang === 'es'
-                  ? 'Selecciona en qué idioma deseas descargar el CV (v1.24):'
-                  : 'Select in which language you wish to download the CV (v1.24):'}
+                  ? 'Selecciona en qué idioma deseas descargar el CV (v1.25):'
+                  : 'Select in which language you wish to download the CV (v1.25):'}
               </p>
               <div className="modal-actions">
                 <button className="btn btn-primary block" onClick={() => handleDownloadCv('es')}>{t.about.downloadCvSpanish}</button>

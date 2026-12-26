@@ -140,7 +140,7 @@ export const translations = {
     footer: {
       bio: "Analista en Sistemas de Información | Data & AI | Software. Especialista en análisis exploratorio de datos, machine learning y diagnóstico y resolución de incidentes en entornos de alta disponibilidad.",
       rights: "Todos los derechos reservados.",
-      version: "v1.23 — Actualizado el 7 de octubre de 2026"
+      version: "v1.25 · Última actualización: 26 de diciembre de 2026"
     }
   },
   en: {
@@ -284,7 +284,7 @@ export const translations = {
     footer: {
       bio: "Information Systems Analyst | Data & AI | Software. Specialized in exploratory data analysis, machine learning, and incident diagnosis in high-availability environments.",
       rights: "All rights reserved.",
-      version: "v1.21. Last updated: 06/27/2026"
+      version: "v1.25 · Last updated: December 26, 2026"
     }
   }
 };
