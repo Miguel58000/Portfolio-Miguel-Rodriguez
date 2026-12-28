@@ -59,6 +59,11 @@ A high-performance professional portfolio showcasing expertise as a Systems Engi
 
 ### Version History
 
+- **v1.26 (28/12/2026)**:
+  - 🎓 **Certifications**: Added *Data Analytics Essentials* (Cisco, 2026)
+  - 🛠️ **Skills Update**: Added Microsoft Excel to Data & Analytics and updated the About Me value description
+  - 🚀 **Maintenance**: Global version and last updated date updated to v1.26 (December 28, 2026)
+
 - **v1.25 (26/12/2026)**:
   - 📂 **CV Update**: Updated Spanish/English CV files
   - 🚀 **Maintenance**: Global version and last updated date updated to v1.25 (December 26, 2026)
@@ -187,6 +192,11 @@ Un portfolio profesional de alto rendimiento que muestra mi perfil como Ingenier
    ```
 
 ### Historial de versiones
+
+- **v1.26 (28/12/2026)**:
+  - 🎓 **Certificaciones**: Se agregó *Data Analytics Essentials* (Cisco, 2026)
+  - 🛠️ **Actualización de habilidades**: Se agregó Microsoft Excel en Data & Analytics y en la descripción de valor de Sobre Mí
+  - 🚀 **Mantenimiento**: Versión global y fecha de última actualización actualizadas a v1.26 (28 de diciembre de 2026)
 
 - **v1.25 (26/12/2026)**:
   - 📂 **Actualización de CV**: Archivos de CV en español e inglés actualizados

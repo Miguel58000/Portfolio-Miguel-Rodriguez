@@ -7,7 +7,7 @@ import {
   FileDown, Moon, Sun, Languages, Github, ExternalLink, Code2, Server, Globe2, Briefcase,
   Database, ShieldCheck, BarChart, LayoutDashboard, Mail, Phone, MapPin, GraduationCap,
   Layers, Terminal, Cloud, CheckCircle2, Send, Cpu, Activity, ChevronDown, ChevronUp,
-  Linkedin, MessageSquare, ArrowUp, Youtube, Menu, X, Brain, Sparkles
+  Linkedin, MessageSquare, ArrowUp, Youtube, Menu, X, Brain, Sparkles, FileSpreadsheet
 } from 'lucide-react';
 
 const UTN_LOGO_URL = "/Logo%20UTN.png";
@@ -180,8 +180,8 @@ function App() {
   const handleDownloadCv = (downloadLang) => {
     const targetLang = downloadLang || lang;
     const link = document.createElement('a');
-    link.href = targetLang === 'es' ? `/cv-es.pdf?v=1.25-${Date.now()}` : `/cv-en.pdf?v=1.25-${Date.now()}`;
-    link.download = `CV_Miguel_Rodriguez_${targetLang.toUpperCase()}_v1.25.pdf`;
+    link.href = targetLang === 'es' ? `/cv-es.pdf?v=1.26-${Date.now()}` : `/cv-en.pdf?v=1.26-${Date.now()}`;
+    link.download = `CV_Miguel_Rodriguez_${targetLang.toUpperCase()}_v1.26.pdf`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -225,6 +225,7 @@ function App() {
         S("Python", ICONS['Python']), S("SQL", ICONS['SQL']), S("Pandas", ICONS['Pandas']),
         S("NumPy", ICONS['NumPy']), S("Scikit-learn", ICONS['Scikit-learn']), S("Power BI", ICONS['Power BI']),
         S("Tableau", ICONS['Tableau']), S("KNIME", ICONS['KNIME']), S("dbt", "/dbt-logo.svg", "dbt-logo-img"),
+        I("Microsoft Excel", <FileSpreadsheet size={14} />),
         I("IBM SPSS Statistics", <Activity size={14} />), I("IBM SPSS Modeler", <Activity size={14} />),
         I("EDA (Exploratory Data Analysis)", <Activity size={14} />),
         I("Data Cleaning & Validation", <CheckCircle2 size={14} />),
@@ -333,8 +334,8 @@ function App() {
   }[c]);
 
   const footerVersion = lang === 'es'
-    ? 'v1.25 · Última actualización: 26 de diciembre de 2026'
-    : 'v1.25 · Last updated: December 26, 2026';
+    ? 'v1.26 · Última actualización: 28 de diciembre de 2026'
+    : 'v1.26 · Last updated: December 28, 2026';
 
   return (
     <div className="shell">
@@ -668,8 +669,8 @@ function App() {
               <h3>{lang === 'es' ? 'Confirmar Descarga' : 'Confirm Download'}</h3>
               <p className="muted">
                 {lang === 'es'
-                  ? 'Selecciona en qué idioma deseas descargar el CV (v1.25):'
-                  : 'Select in which language you wish to download the CV (v1.25):'}
+                  ? 'Selecciona en qué idioma deseas descargar el CV (v1.26):'
+                  : 'Select in which language you wish to download the CV (v1.26):'}
               </p>
               <div className="modal-actions">
                 <button className="btn btn-primary block" onClick={() => handleDownloadCv('es')}>{t.about.downloadCvSpanish}</button>

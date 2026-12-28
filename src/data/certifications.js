@@ -18,6 +18,7 @@ export const certificationsData = [
   {
     category: 'Data Science, AI & Python',
     certs: [
+      { id: 37, title: 'Data Analytics Essentials', issuer: 'Cisco', year: '2026' },
       { id: 7, title: 'AI/BI for Data Analytics', issuer: 'Databricks', year: '2026' },
       { id: 8, title: 'Knowledge Badge - Get Started with AI Agents on Databricks', issuer: 'Databricks', year: '2026' },
       { id: 26, title: 'AI Agent Fundamentals', issuer: 'Databricks', year: '2026' },

@@ -23,7 +23,7 @@ export const translations = {
       p2: "En entornos de producción de alta disponibilidad (salud pública y hospitalario), me he especializado en resolución de incidentes técnicos, diagnóstico entre capas de aplicación, base de datos y sistema operativo, troubleshooting de APIs e integraciones, y validación funcional.",
       valueTitle: "Mi valor agregado:",
       dataAiLabel: "Data & AI / Machine Learning:",
-      dataAiDesc: "Análisis exploratorio de datos (EDA), clustering, modelado predictivo, LLMs, prompt engineering y Business Intelligence (Power BI, Tableau, SPSS, KNIME, dbt).",
+      dataAiDesc: "Análisis exploratorio de datos (EDA), clustering, modelado predictivo, LLMs, prompt engineering y Business Intelligence (Power BI, Tableau, Microsoft Excel, SPSS, KNIME, dbt).",
       opsLabel: "Sistemas & Soporte en Producción:",
       opsDesc: "Diagnóstico y resolución de fallas en entornos de alta disponibilidad, análisis de logs, troubleshooting de APIs e integraciones.",
       stackLabel: "Backend, APIs & Bases de Datos:",
@@ -140,7 +140,7 @@ export const translations = {
     footer: {
       bio: "Analista en Sistemas de Información | Data & AI | Software. Especialista en análisis exploratorio de datos, machine learning y diagnóstico y resolución de incidentes en entornos de alta disponibilidad.",
       rights: "Todos los derechos reservados.",
-      version: "v1.25 · Última actualización: 26 de diciembre de 2026"
+      version: "v1.26 · Última actualización: 28 de diciembre de 2026"
     }
   },
   en: {
@@ -167,7 +167,7 @@ export const translations = {
       p2: "In high-availability production environments (public health and critical hospital infrastructure), I have focused on diagnosing and resolving critical incidents, analyzing logs, troubleshooting APIs and integrations, and ensuring data consistency across application, database, and OS layers.",
       valueTitle: "What I bring to the table:",
       dataAiLabel: "Data & AI / Machine Learning:",
-      dataAiDesc: "Exploratory data analysis (EDA), clustering, predictive modeling, LLMs, prompt engineering, and Business Intelligence (Power BI, Tableau, SPSS, KNIME, dbt).",
+      dataAiDesc: "Exploratory data analysis (EDA), clustering, predictive modeling, LLMs, prompt engineering, and Business Intelligence (Power BI, Tableau, Microsoft Excel, SPSS, KNIME, dbt).",
       opsLabel: "Systems & Production Support:",
       opsDesc: "Root-cause incident resolution in high-availability environments, log analysis, and API & integration troubleshooting.",
       stackLabel: "Backend, APIs & Databases:",
@@ -284,7 +284,7 @@ export const translations = {
     footer: {
       bio: "Information Systems Analyst | Data & AI | Software. Specialized in exploratory data analysis, machine learning, and incident diagnosis in high-availability environments.",
       rights: "All rights reserved.",
-      version: "v1.25 · Last updated: December 26, 2026"
+      version: "v1.26 · Last updated: December 28, 2026"
     }
   }
 };
